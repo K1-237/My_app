@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <!-- ScrollView for small screens -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="20dp"
+            android:layout_gravity="center_vertical">
+
+            <!-- The White Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/white_card"
+                android:padding="30dp"
+                android:gravity="center">
+
+                <!-- Logo -->
+                <ImageView
+                    android:id="@+id/ivLoginLogo"
+                    android:layout_width="90dp"
+                    android:layout_height="90dp"
+                    android:layout_marginBottom="20dp"
+                    android:src="@drawable/logo"
+                    android:background="@drawable/rounded_image_border"
+                    android:padding="4dp"
+                    android:scaleType="centerCrop"
+                    android:clipToOutline="true" />
+
+                <!-- Title -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Welcome Back"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#333333"
+                    android:layout_marginBottom="25dp"/>
+
+                <!-- Email Input -->
+                <EditText
+                    android:id="@+id/etLoginEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Email (@gmail.com)"
+                    android:background="@drawable/input_bg"
+                    android:layout_marginBottom="15dp"
+                    android:inputType="textEmailAddress" />
+
+                <!-- Password Container (Input + Eye) -->
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="15dp">
+
+                    <EditText
+                        android:id="@+id/etLoginPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Password"
+                        android:background="@drawable/input_bg"
+                        android:inputType="textPassword"
+                        android:paddingEnd="50dp"
+                        android:paddingRight="50dp" />
+
+                    <ImageView
+                        android:id="@+id/ivTogglePassword"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_gravity="end|center_vertical"
+                        android:padding="8dp"
+                        android:src="@android:drawable/ic_menu_view"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="Toggle Password" />
+
+                </FrameLayout>
+
+                <!-- Row for Toggle Switch and Forgot Password -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="25dp"
+                    android:gravity="center_vertical">
+
+                    <!-- THE TOGGLE SWITCH -->
+                    <Switch
+                        android:id="@+id/swRememberMe"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Remember me"
+                        android:textSize="14sp"
+                        android:textColor="#555555"
+                        android:thumbTint="#6200EE"
+                        android:trackTint="#E0E0E0" />
+
+                    <!-- Spacer -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="1dp"
+                        android:layout_weight="1" />
+
+                    <!-- Forgot Password Link -->
+                    <TextView
+                        android:id="@+id/tvForgotPassword"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Forgot Password?"
+                        android:textSize="14sp"
+                        android:textColor="#6200EE"
+                        android:textStyle="bold"/>
+
+                </LinearLayout>
+
+                <!-- Login Button -->
+                <Button
+                    android:id="@+id/btnLogin"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Log In"
+                    android:textSize="16sp"
+                    android:background="@drawable/btn_orange"
+                    android:textColor="#FFFFFF" />
+
+                <!-- Spacer -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="20dp" />
+
+                <!-- Social Login Section -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <!-- Google Button -->
+                    <Button
+                        android:id="@+id/btnGoogleLogin"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_marginBottom="15dp"
+                        android:background="@drawable/btn_google"
+                        android:text="Continue with Google"
+                        android:textColor="#333333"
+                        android:textAllCaps="false"
+                        android:drawableStart="@android:drawable/ic_menu_share"
+                        android:drawableLeft="@android:drawable/ic_menu_share"
+                        android:drawablePadding="10dp"
+                        android:paddingLeft="20dp"
+                        android:paddingRight="20dp"
+                        android:gravity="center|start"/>
+
+                    <!-- Facebook Button -->
+                    <Button
+                        android:id="@+id/btnFacebookLogin"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:background="@drawable/btn_facebook"
+                        android:text="Continue with Facebook"
+                        android:textColor="#FFFFFF"
+                        android:textAllCaps="false"
+                        android:drawableStart="@android:drawable/ic_menu_share"
+                        android:drawableLeft="@android:drawable/ic_menu_share"
+                        android:drawableTint="#FFFFFF"
+                        android:drawablePadding="10dp"
+                        android:paddingLeft="20dp"
+                        android:paddingRight="20dp"
+                        android:gravity="center|start"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Sign Up Link -->
+            <TextView
+                android:id="@+id/tvGoToSignUp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Don't have an account? Sign Up"
+                android:layout_marginTop="20dp"
+                android:textColor="#6200EE"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

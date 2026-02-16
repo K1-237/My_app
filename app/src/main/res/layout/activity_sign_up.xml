@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="20dp"
+            android:layout_gravity="center_vertical">
+
+            <!-- The White Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/white_card"
+                android:padding="30dp">
+
+                <!-- Title -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Create Account"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="#333333"
+                    android:layout_marginBottom="25dp"/>
+
+                <!-- Name Input -->
+                <EditText
+                    android:id="@+id/etName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Full Name"
+                    android:background="@drawable/input_bg"
+                    android:layout_marginBottom="15dp"
+                    android:inputType="textPersonName" />
+
+                <!-- Email Input -->
+                <EditText
+                    android:id="@+id/etEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Email (@gmail.com)"
+                    android:background="@drawable/input_bg"
+                    android:layout_marginBottom="15dp"
+                    android:inputType="textEmailAddress" />
+
+                <!-- Phone Input -->
+                <EditText
+                    android:id="@+id/etPhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="+237 6xx xx xx xx"
+                    android:background="@drawable/input_bg"
+                    android:layout_marginBottom="15dp"
+                    android:inputType="phone" />
+
+                <!-- Gender Input -->
+                <EditText
+                    android:id="@+id/etGender"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Gender (Male/Female)"
+                    android:background="@drawable/input_bg"
+                    android:layout_marginBottom="15dp"
+                    android:inputType="text" />
+
+                <!-- Password Container (Input + Eye) -->
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="25dp">
+
+                    <EditText
+                        android:id="@+id/etPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Password (8+ chars)"
+                        android:background="@drawable/input_bg"
+                        android:inputType="textPassword"
+                        android:paddingEnd="50dp"
+                        android:paddingRight="50dp" />
+
+                    <ImageView
+                        android:id="@+id/ivTogglePassword"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_gravity="end|center_vertical"
+                        android:padding="8dp"
+                        android:src="@android:drawable/ic_menu_view"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="Toggle Password" />
+
+                </FrameLayout>
+
+                <!-- Sign Up Button -->
+                <Button
+                    android:id="@+id/btnSignUp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Sign Up"
+                    android:textSize="16sp"
+                    android:background="@drawable/btn_orange"
+                    android:textColor="#FFFFFF" />
+
+                <!-- Spacer -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="20dp" />
+
+                <!-- Social Login Section -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <!-- Google Button -->
+                    <Button
+                        android:id="@+id/btnGoogleLogin"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_marginBottom="15dp"
+                        android:background="@drawable/btn_google"
+                        android:text="Continue with Google"
+                        android:textColor="#333333"
+                        android:textAllCaps="false"
+                        android:drawableStart="@android:drawable/ic_menu_share"
+                        android:drawableLeft="@android:drawable/ic_menu_share"
+                        android:drawablePadding="10dp"
+                        android:paddingLeft="20dp"
+                        android:paddingRight="20dp"
+                        android:gravity="center|start"/>
+
+                    <!-- Facebook Button -->
+                    <Button
+                        android:id="@+id/btnFacebookLogin"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:background="@drawable/btn_facebook"
+                        android:text="Continue with Facebook"
+                        android:textColor="#FFFFFF"
+                        android:textAllCaps="false"
+                        android:drawableStart="@android:drawable/ic_menu_share"
+                        android:drawableLeft="@android:drawable/ic_menu_share"
+                        android:drawableTint="#FFFFFF"
+                        android:drawablePadding="10dp"
+                        android:paddingLeft="20dp"
+                        android:paddingRight="20dp"
+                        android:gravity="center|start"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Log In Link -->
+            <TextView
+                android:id="@+id/tvGoToLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Already have an account? Log In"
+                android:layout_marginTop="20dp"
+                android:textColor="#6200EE"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>
